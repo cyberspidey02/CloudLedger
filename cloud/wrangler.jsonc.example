@@ -1,0 +1,12 @@
+{
+  "name": "cloudledger-demo",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-29",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "cloudledger-db-demo",
+      "database_id": "REPLACE_WITH_NEW_DATABASE_ID"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+# Local environments and build caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+node_modules/
+.wrangler/
+.vscode/
+# Deployment-specific configuration and secrets
+/cloud/wrangler.jsonc
+/cloud/wrangler.toml
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.streamlit/secrets.toml
+*.pem
+*.key
+*.p12
+*.pfx
+*.enc
+*.sqlite*
+*.db
+# Local case data, trust anchors and private reports
+/evidence/*
+!/evidence/.gitkeep
+/reports/*
+!/reports/.gitkeep
+/checkpoints/*
+!/checkpoints/.gitkeep
+/trust/
+*.zip
+*.log
